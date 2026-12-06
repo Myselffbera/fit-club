@@ -1,0 +1,6 @@
+{
+  "name": "Fit Club",
+  "description": "Personal fitness profile, smart AI diet planner, Indian food & calorie tracker, workout planner, habit score dashboard, and AI fitness coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
